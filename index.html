@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Ehtram Khan — Full Stack Developer & UI/UX Engineer. Crafting digital experiences that matter." />
+  <meta name="keywords" content="full stack developer, web developer, portfolio, UI/UX, React, Node.js" />
+  <meta name="author" content="Ehtram Khan" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Ehtram Khan | Full Stack Developer" />
+  <meta property="og:description" content="Crafting high-performance web applications with modern technologies." />
+  <meta property="og:type" content="website" />
+
+  <title>Ehtram Khan | Full Stack Developer</title>
+  <link rel="website Icon" type="png" href="EK_logo.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Syne:wght@400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500&display=swap"
+    rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+
+</head>
+
+<body>
+
+  <!-- ============================================================
+       CUSTOM CURSOR
+  ============================================================ -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-outline" id="cursorOutline" aria-hidden="true"></div>
+
+  <!-- ============================================================
+       PRELOADER
+  ============================================================ -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <div class="preloader__logo">EK</div>
+      <div class="preloader__bar"><span></span></div>
+      <p class="preloader__text">Initializing...</p>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       NAVIGATION
+  ============================================================ -->
+  <header class="navbar" id="navbar" role="banner">
+    <nav class="navbar__container" aria-label="Primary navigation">
+      <a href="#home" class="navbar__logo" aria-label="Alex Mercer Home">
+        <span class="logo-bracket">&lt;</span>EK<span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <ul class="navbar__menu" id="navMenu" role="menubar">
+        <li role="none"><a href="#about" role="menuitem" class="navbar__link">About</a></li>
+        <li role="none"><a href="#skills" role="menuitem" class="navbar__link">Skills</a></li>
+        <li role="none"><a href="#projects" role="menuitem" class="navbar__link">Projects</a></li>
+        <li role="none"><a href="#experience" role="menuitem" class="navbar__link">Experience</a></li>
+        <li role="none"><a href="#testimonials" role="menuitem" class="navbar__link">Reviews</a></li>
+        <li role="none"><a href="#contact" role="menuitem" class="navbar__link navbar__link--cta">Get In Touch</a></li>
+      </ul>
+
+      <button class="navbar__toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============================================================
+         HERO SECTION
+    ============================================================ -->
+    <section class="hero" id="home" aria-label="Hero introduction">
+      <canvas class="hero__canvas" id="heroCanvas" aria-hidden="true"></canvas>
+      <div class="hero__noise" aria-hidden="true"></div>
+      <div class="hero__grid" aria-hidden="true"></div>
+
+      <div class="hero__content">
+        <div class="hero__eyebrow" data-reveal>
+          <span class="hero__status-dot" aria-hidden="true"></span>
+          Available for new projects
+        </div>
+
+        <h1 class="hero__title" data-reveal>
+          <span class="hero__title-line">FULL STACK</span>
+          <span class="hero__title-line hero__title-line--accent">DEVELOPER</span>
+          <span class="hero__title-line">& ENGINEER</span>
+        </h1>
+
+        <p class="hero__description" data-reveal>
+          I build fast, scalable, and visually striking web applications.<br />
+          From pixel-perfect UIs to rock-solid backends — I do both.
+        </p>
+
+        <div class="hero__actions" data-reveal>
+          <a href="#projects" class="btn btn--primary">
+            <span>View My Work</span>
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+          <a href="#contact" class="btn btn--ghost">
+            <span>Let's Talk</span>
+          </a>
+        </div>
+
+        <div class="hero__stats" data-reveal>
+          <div class="hero__stat">
+            <span class="hero__stat-number" data-counter="8">0</span><span class="hero__stat-suffix">+</span>
+            <p>Years Experience</p>
+          </div>
+          <div class="hero__stat-divider" aria-hidden="true"></div>
+          <div class="hero__stat">
+            <span class="hero__stat-number" data-counter="120">0</span><span class="hero__stat-suffix">+</span>
+            <p>Projects Delivered</p>
+          </div>
+          <div class="hero__stat-divider" aria-hidden="true"></div>
+          <div class="hero__stat">
+            <span class="hero__stat-number" data-counter="48">0</span><span class="hero__stat-suffix">+</span>
+            <p>Happy Clients</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__badges" aria-hidden="true">
+        <div class="hero__badge" style="--delay:0s">React</div>
+        <div class="hero__badge" style="--delay:0.4s">Node.js</div>
+        <div class="hero__badge" style="--delay:0.8s">TypeScript</div>
+        <div class="hero__badge" style="--delay:1.2s">PostgreSQL</div>
+        <div class="hero__badge" style="--delay:1.6s">Docker</div>
+      </div>
+
+      <a href="#about" class="hero__scroll" aria-label="Scroll to about section">
+        <span class="hero__scroll-line"></span>
+        <span class="hero__scroll-text">Scroll</span>
+      </a>
+    </section>
+
+    <!-- ============================================================
+         ABOUT SECTION
+    ============================================================ -->
+    <section class="about section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="about__inner">
+
+          <div class="about__visual" data-reveal="left">
+            <div class="about__img-wrapper">
+              <div class="about__img-frame" aria-hidden="true"></div>
+              <div class="about__avatar" aria-label="Ehtram Khan profile photo">
+                <div><img src="passport.png"></div>
+                <defs>
+                  <linearGradient id="avatarGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" style="stop-color:#e63946;stop-opacity:0.8" />
+                    <stop offset="100%" style="stop-color:#1a1a1a;stop-opacity:1" />
+                  </linearGradient>
+                </defs>
+                <rect width="300" height="380" fill="url(#avatarGrad)" rx="4" />
+                <circle cx="150" cy="120" r="55" fill="#0a0a0a" opacity="0.6" />
+                <ellipse cx="150" cy="310" rx="90" ry="60" fill="#0a0a0a" opacity="0.5" />
+                <text x="50%" y="52%" dominant-baseline="middle" text-anchor="middle" fill="rgba(255,255,255,0.15)"
+                  font-family="Bebas Neue" font-size="60"></text>
+              </div>
+              <div class="about__badge" aria-label="2+ years experience">
+                <span class="about__badge-number">2+</span>
+                <span class="about__badge-label">Years of<br />Excellence</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about__content" data-reveal="right">
+            <div class="section__eyebrow">Who I Am</div>
+            <h2 class="section__title" id="about-heading">
+              Crafting Digital<br /><em>Experiences</em> That Matter
+            </h2>
+            <p class="about__lead">
+              I'm <strong>Ehtram Khan</strong>, a Full Stack Developer based in DIKhan with a passion for
+              building products that live at the intersection of great design and engineering excellence.
+            </p>
+            <p class="about__body">
+              With 2+ years of professional experience, I've worked with startups and
+              architecting scalable systems, leading engineering teams, and shipping features that
+              users actually love. I believe code is a craft, and I treat every line as a deliberate decision.
+            </p>
+
+            <div class="about__highlights">
+              <div class="about__highlight">
+                <i class="fa-solid fa-code" aria-hidden="true"></i>
+                <span>Clean, maintainable code</span>
+              </div>
+              <div class="about__highlight">
+                <i class="fa-solid fa-rocket" aria-hidden="true"></i>
+                <span>Performance-first mindset</span>
+              </div>
+              <div class="about__highlight">
+                <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+                <span>End-to-end ownership</span>
+              </div>
+              <div class="about__highlight">
+                <i class="fa-solid fa-users" aria-hidden="true"></i>
+                <span>Cross-functional collaboration</span>
+              </div>
+            </div>
+
+            <div class="about__actions">
+              <a href="#contact" class="btn btn--primary">Hire Me</a>
+              <a href="Ehtram_Khan_CV.pdf" class="btn btn--outline" download aria-label="Download CV">
+                <i class="fa-solid fa-download" aria-hidden="true"></i> Download CV
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SKILLS SECTION
+    ============================================================ -->
+    <section class="skills section" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section__header" data-reveal>
+          <div class="section__eyebrow">What I Work With</div>
+          <h2 class="section__title" id="skills-heading">Technical <em>Arsenal</em></h2>
+          <p class="section__subtitle">A curated stack of technologies I use to build exceptional products.</p>
+        </div>
+
+        <div class="skills__tabs" role="tablist" aria-label="Skill categories" data-reveal>
+          <button class="skills__tab skills__tab--active" role="tab" aria-selected="true"
+            data-tab="frontend">Frontend</button>
+          <button class="skills__tab" role="tab" aria-selected="false" data-tab="backend">Backend</button>
+          <button class="skills__tab" role="tab" aria-selected="false" data-tab="tools">Tools & DevOps</button>
+        </div>
+
+        <div class="skills__panel skills__panel--active" id="tab-frontend" role="tabpanel" data-reveal>
+          <div class="skills__grid">
+            <div class="skill-card">
+              <div class="skill-card__icon"><i class="fa-brands fa-react" aria-hidden="true"></i></div>
+              <h3 class="skill-card__name">React / Next.js</h3>
+              <div class="skill-card__bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"
+                aria-label="React proficiency 95%">
+                <span style="--width:95%"></span>
+              </div>
+              <span class="skill-card__percent">95%</span>
+            </div>
+            <div class="skill-card">
+              <div class="skill-card__icon"><i class="fa-brands fa-js" aria-hidden="true"></i></div>
+              <h3 class="skill-card__name">TypeScript</h3>
+              <div class="skill-card__bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"
+                aria-label="TypeScript proficiency 90%">
+                <span style="--width:90%"></span>
+              </div>
+              <span class="skill-card__percent">90%</span>
+            </div>
+            <div class="skill-card">
+              <div class="skill-card__icon"><i class="fa-brands fa-css3-alt" aria-hidden="true"></i></div>
+              <h3 class="skill-card__name">CSS / Tailwind</h3>
+              <div class="skill-card__bar" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100"
+                aria-label="CSS proficiency 92%">
+                <span style="--width:92%"></span>
+              </div>
+              <span class="skill-card__percent">92%</span>
+            </div>
+            <div class="skill-card">
+              <div class="skill-card__icon"><i class="fa-brands fa-vuejs" aria-hidden="true"></i></div>
+              <h3 class="skill-card__name">Vue.js</h3>
+              <div class="skill-card__bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"
+                aria-label="Vue proficiency 80%">
+                <span style="--width:80%"></span>
+              </div>
+              <span class="skill-card__percent">80%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills__panel" id="tab-backend" role="tabpanel" data-reveal>
+          <div class="skills__grid">
+            <div class="skill-card">
+              <div class="skill-card__icon"><i class="fa-brands fa-node-js" aria-hidden="true"></i></div>
+              <h3 class="skill-card__name">Node.js / Express</h3>
+              <div class="skill-card__bar" role="progressbar" aria-valuenow="93" aria-valuemin="0" aria-valuemax="100"
+                aria-label="Node.js proficiency 93%">
+                <span style="--width:93%"></span>
+              </div>
+              <span class="skill-card__percent">93%</span>
+            </div>
+            <div class="skill-card">
+              <div class="skill-card__icon"><i class="fa-solid fa-database" aria-hidden="true"></i></div>
+              <h3 class="skill-card__name">PostgreSQL / MySQL</h3>
+              <div class="skill-card__bar" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"
+                aria-label="PostgreSQL proficiency 88%">
+                <span style="--width:88%"></span>
+              </div>
+              <span class="skill-card__percent">88%</span>
+            </div>
+            <div class="skill-card">
+              <div class="skill-card__icon"><i class="fa-solid fa-leaf" aria-hidden="true"></i></div>
+              <h3 class="skill-card__name">MongoDB</h3>
+              <div class="skill-card__bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"
+                aria-label="MongoDB proficiency 85%">
+                <span style="--width:85%"></span>
+              </div>
+              <span class="skill-card__percent">85%</span>
+            </div>
+            <div class="skill-card">
+              <div class="skill-card__icon"><i class="fa-brands fa-python" aria-hidden="true"></i></div>
+              <h3 class="skill-card__name">Python / FastAPI</h3>
+              <div class="skill-card__bar" role="progressbar" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100"
+                aria-label="Python proficiency 78%">
+                <span style="--width:78%"></span>
+              </div>
+              <span class="skill-card__percent">78%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills__panel" id="tab-tools" role="tabpanel" data-reveal>
+          <div class="skills__grid">
+            <div class="skill-card">
+              <div class="skill-card__icon"><i class="fa-brands fa-docker" aria-hidden="true"></i></div>
+              <h3 class="skill-card__name">Docker / Kubernetes</h3>
+              <div class="skill-card__bar" role="progressbar" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100"
+                aria-label="Docker proficiency 82%">
+                <span style="--width:82%"></span>
+              </div>
+              <span class="skill-card__percent">82%</span>
+            </div>
+            <div class="skill-card">
+              <div class="skill-card__icon"><i class="fa-brands fa-aws" aria-hidden="true"></i></div>
+              <h3 class="skill-card__name">AWS / GCP</h3>
+              <div class="skill-card__bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"
+                aria-label="AWS proficiency 80%">
+                <span style="--width:80%"></span>
+              </div>
+              <span class="skill-card__percent">80%</span>
+            </div>
+            <div class="skill-card">
+              <div class="skill-card__icon"><i class="fa-brands fa-git-alt" aria-hidden="true"></i></div>
+              <h3 class="skill-card__name">Git / CI/CD</h3>
+              <div class="skill-card__bar" role="progressbar" aria-valuenow="91" aria-valuemin="0" aria-valuemax="100"
+                aria-label="Git proficiency 91%">
+                <span style="--width:91%"></span>
+              </div>
+              <span class="skill-card__percent">91%</span>
+            </div>
+            <div class="skill-card">
+              <div class="skill-card__icon"><i class="fa-solid fa-shield" aria-hidden="true"></i></div>
+              <h3 class="skill-card__name">Security / DevSecOps</h3>
+              <div class="skill-card__bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"
+                aria-label="Security proficiency 75%">
+                <span style="--width:75%"></span>
+              </div>
+              <span class="skill-card__percent">75%</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PROJECTS SECTION
+    ============================================================ -->
+    <section class="projects section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section__header" data-reveal>
+          <div class="section__eyebrow">Selected Work</div>
+          <h2 class="section__title" id="projects-heading">Featured <em>Projects</em></h2>
+          <p class="section__subtitle">A few highlights from over 120 projects shipped in production.</p>
+        </div>
+
+        <div class="projects__filters" role="group" aria-label="Project filters" data-reveal>
+          <button class="filter-btn filter-btn--active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+          <button class="filter-btn" data-filter="frontend">Frontend</button>
+          <button class="filter-btn" data-filter="backend">Backend</button>
+        </div>
+
+        <div class="projects__grid" id="projectsGrid" data-reveal>
+
+          <article class="project-card" data-category="fullstack" data-reveal>
+            <div class="project-card__visual">
+              <div class="project-card__img" aria-hidden="true">
+                <div class="project-card__placeholder" data-label="NeuroCommerce"></div>
+              </div>
+              <div class="project-card__overlay">
+                <a href="#" class="project-card__link" aria-label="View NeuroCommerce live"><i
+                    class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                <a href="#" class="project-card__link" aria-label="View NeuroCommerce source code"><i
+                    class="fa-brands fa-github" aria-hidden="true"></i></a>
+              </div>
+            </div>
+            <div class="project-card__content">
+              <div class="project-card__meta">
+                <span class="project-card__tag">Full Stack</span>
+                <span class="project-card__year">2024</span>
+              </div>
+              <h3 class="project-card__title">NeuroCommerce</h3>
+              <p class="project-card__desc">AI-powered e-commerce platform with personalized recommendations, real-time
+                inventory, and a React + Node.js architecture serving 50k+ daily users.</p>
+              <ul class="project-card__stack" aria-label="Technologies used">
+                <li>React</li>
+                <li>Node.js</li>
+                <li>PostgreSQL</li>
+                <li>Redis</li>
+                <li>AWS</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-card project-card--featured" data-category="fullstack" data-reveal>
+            <div class="project-card__visual">
+              <div class="project-card__img" aria-hidden="true">
+                <div class="project-card__placeholder" data-label="DataPulse"></div>
+              </div>
+              <div class="project-card__overlay">
+                <a href="#" class="project-card__link" aria-label="View DataPulse live"><i
+                    class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                <a href="#" class="project-card__link" aria-label="View DataPulse source"><i class="fa-brands fa-github"
+                    aria-hidden="true"></i></a>
+              </div>
+            </div>
+            <div class="project-card__content">
+              <div class="project-card__meta">
+                <span class="project-card__tag project-card__tag--featured">Featured</span>
+                <span class="project-card__year">2024</span>
+              </div>
+              <h3 class="project-card__title">DataPulse Analytics</h3>
+              <p class="project-card__desc">Enterprise-grade real-time analytics dashboard processing 10M+ events/day
+                with WebSocket streaming, D3.js visualizations, and a microservices backend.</p>
+              <ul class="project-card__stack" aria-label="Technologies used">
+                <li>Next.js</li>
+                <li>Express</li>
+                <li>MongoDB</li>
+                <li>D3.js</li>
+                <li>Docker</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="frontend" data-reveal>
+            <div class="project-card__visual">
+              <div class="project-card__img" aria-hidden="true">
+                <div class="project-card__placeholder" data-label="LunaUI"></div>
+              </div>
+              <div class="project-card__overlay">
+                <a href="#" class="project-card__link" aria-label="View LunaUI live"><i
+                    class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                <a href="#" class="project-card__link" aria-label="View LunaUI source"><i class="fa-brands fa-github"
+                    aria-hidden="true"></i></a>
+              </div>
+            </div>
+            <div class="project-card__content">
+              <div class="project-card__meta">
+                <span class="project-card__tag">Frontend</span>
+                <span class="project-card__year">2024</span>
+              </div>
+              <h3 class="project-card__title">LunaUI Design System</h3>
+              <p class="project-card__desc">Open-source component library with 80+ accessible components, Storybook
+                docs, dark/light theming, and zero-dependency core modules.</p>
+              <ul class="project-card__stack" aria-label="Technologies used">
+                <li>React</li>
+                <li>TypeScript</li>
+                <li>Storybook</li>
+                <li>Rollup</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="backend" data-reveal>
+            <div class="project-card__visual">
+              <div class="project-card__img" aria-hidden="true">
+                <div class="project-card__placeholder" data-label="VaultAPI"></div>
+              </div>
+              <div class="project-card__overlay">
+                <a href="#" class="project-card__link" aria-label="View VaultAPI live"><i
+                    class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                <a href="#" class="project-card__link" aria-label="View VaultAPI source"><i class="fa-brands fa-github"
+                    aria-hidden="true"></i></a>
+              </div>
+            </div>
+            <div class="project-card__content">
+              <div class="project-card__meta">
+                <span class="project-card__tag">Backend</span>
+                <span class="project-card__year">2024</span>
+              </div>
+              <h3 class="project-card__title">VaultAPI Gateway</h3>
+              <p class="project-card__desc">Secure API gateway with OAuth2, rate limiting, request transformation, and
+                comprehensive logging — handling 5M+ requests daily across 30 microservices.</p>
+              <ul class="project-card__stack" aria-label="Technologies used">
+                <li>Node.js</li>
+                <li>Redis</li>
+                <li>JWT</li>
+                <li>Kubernetes</li>
+                <li>Grafana</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="fullstack" data-reveal>
+            <div class="project-card__visual">
+              <div class="project-card__img" aria-hidden="true">
+                <div class="project-card__placeholder" data-label="MindSpace"></div>
+              </div>
+              <div class="project-card__overlay">
+                <a href="#" class="project-card__link" aria-label="View MindSpace live"><i
+                    class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                <a href="#" class="project-card__link" aria-label="View MindSpace source"><i class="fa-brands fa-github"
+                    aria-hidden="true"></i></a>
+              </div>
+            </div>
+            <div class="project-card__content">
+              <div class="project-card__meta">
+                <span class="project-card__tag">Full Stack</span>
+                <span class="project-card__year">2024</span>
+              </div>
+              <h3 class="project-card__title">MindSpace SaaS</h3>
+              <p class="project-card__desc">Project management SaaS with Kanban boards, real-time collaboration, Stripe
+                billing, and team analytics. 2k+ paying subscribers.</p>
+              <ul class="project-card__stack" aria-label="Technologies used">
+                <li>Vue.js</li>
+                <li>FastAPI</li>
+                <li>PostgreSQL</li>
+                <li>Stripe</li>
+                <li>GCP</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="frontend" data-reveal>
+            <div class="project-card__visual">
+              <div class="project-card__img" aria-hidden="true">
+                <div class="project-card__placeholder" data-label="MotionKit"></div>
+              </div>
+              <div class="project-card__overlay">
+                <a href="#" class="project-card__link" aria-label="View MotionKit live"><i
+                    class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                <a href="#" class="project-card__link" aria-label="View MotionKit source"><i class="fa-brands fa-github"
+                    aria-hidden="true"></i></a>
+              </div>
+            </div>
+            <div class="project-card__content">
+              <div class="project-card__meta">
+                <span class="project-card__tag">Frontend</span>
+                <span class="project-card__year">2023</span>
+              </div>
+              <h3 class="project-card__title">MotionKit Animations</h3>
+              <p class="project-card__desc">A lightweight (3kb) JavaScript animation library focused on performance,
+                with a declarative API, spring physics, and GPU-accelerated transforms.</p>
+              <ul class="project-card__stack" aria-label="Technologies used">
+                <li>JavaScript</li>
+                <li>Canvas API</li>
+                <li>WebGL</li>
+                <li>Vite</li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         EXPERIENCE SECTION
+    ============================================================ -->
+    <section class="experience section" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section__header" data-reveal>
+          <div class="section__eyebrow">Career Path</div>
+          <h2 class="section__title" id="experience-heading">Work <em>Experience</em></h2>
+          <p class="section__subtitle">My professional journey in building software that scales.</p>
+        </div>
+
+        <div class="timeline" role="list" data-reveal>
+
+          <div class="timeline__item" role="listitem" data-reveal>
+            <div class="timeline__dot" aria-hidden="true"><span></span></div>
+            <div class="timeline__card glass-card">
+              <div class="timeline__header">
+                <div>
+                  <h3 class="timeline__title">Senior Full Stack Engineer</h3>
+                  <p class="timeline__company"><i class="fa-solid fa-building" aria-hidden="true"></i> Cadet College
+                    Kohat</p>
+                </div>
+                <div class="timeline__period">
+                  <span class="timeline__badge">Current</span>
+                  <time>2023 – Present</time>
+                </div>
+              </div>
+              <p class="timeline__desc">Lead engineer on the core product team. Architected a microservices migration
+                that improved system throughput by 340%. Mentored a team of 6 junior developers and established
+                company-wide code review standards.</p>
+              <ul class="timeline__achievements" aria-label="Key achievements">
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Reduced API response time by 65% through query
+                  optimization and Redis caching</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Launched 4 major product features contributing
+                  to $200 ARR growth</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Established CI/CD pipelines that cut deployment
+                  time from 45min to 8min</li>
+              </ul>
+              <div class="timeline__stack"><span>React</span><span>Node.js</span><span>AWS</span><span>Terraform</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline__item" role="listitem" data-reveal>
+            <div class="timeline__dot" aria-hidden="true"><span></span></div>
+            <div class="timeline__card glass-card">
+              <div class="timeline__header">
+                <div>
+                  <h3 class="timeline__title">Full Stack Developer</h3>
+                  <p class="timeline__company"><i class="fa-solid fa-building" aria-hidden="true"></i> Cadet College
+                    Kohat Labs</p>
+                </div>
+                <div class="timeline__period"><time>2023 – 2025</time></div>
+              </div>
+              <p class="timeline__desc">Built and maintained multiple client-facing SaaS products. Collaborated directly
+                with design and product to ship pixel-perfect UIs with complex data visualization components.</p>
+              <ul class="timeline__achievements" aria-label="Key achievements">
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Rebuilt the flagship dashboard — 200% increase
+                  in user engagement</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Integrated Stripe payments, increasing checkout
+                  conversion by 28%</li>
+              </ul>
+              <div class="timeline__stack">
+                <span>Vue.js</span><span>Express</span><span>PostgreSQL</span><span>GCP</span></div>
+            </div>
+          </div>
+
+          <div class="timeline__item" role="listitem" data-reveal>
+            <div class="timeline__dot" aria-hidden="true"><span></span></div>
+            <div class="timeline__card glass-card">
+              <div class="timeline__header">
+                <div>
+                  <h3 class="timeline__title">Frontend Developer</h3>
+                  <p class="timeline__company"><i class="fa-solid fa-building" aria-hidden="true"></i> Cadet College
+                    Kohat</p>
+                </div>
+                <div class="timeline__period"><time>2022 – 2024</time></div>
+              </div>
+              <p class="timeline__desc">Delivered 25+ client websites and web apps with a strong focus on accessibility,
+                performance, and cross-browser compatibility. Introduced React to the agency's tech stack.</p>
+              <div class="timeline__stack"><span>React</span><span>SCSS</span><span>WordPress</span><span>GraphQL</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline__item" role="listitem" data-reveal>
+            <div class="timeline__dot" aria-hidden="true"><span></span></div>
+            <div class="timeline__card glass-card">
+              <div class="timeline__header">
+                <div>
+                  <h3 class="timeline__title">Junior Web Developer</h3>
+                  <p class="timeline__company"><i class="fa-solid fa-building" aria-hidden="true"></i> Cadet College
+                    Kohat</p>
+                </div>
+                <div class="timeline__period"><time>2022 – 2025</time></div>
+              </div>
+              <p class="timeline__desc">Started my professional career building interactive landing pages, e-commerce
+                stores, and custom WordPress themes. Learned the foundations of responsive design and backend PHP/MySQL.
+              </p>
+              <div class="timeline__stack">
+                <span>HTML/CSS</span><span>JavaScript</span><span>PHP</span><span>MySQL</span></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         TESTIMONIALS SECTION
+    ============================================================ -->
+    <section class="testimonials section" id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <div class="section__header" data-reveal>
+          <div class="section__eyebrow">Client Voices</div>
+          <h2 class="section__title" id="testimonials-heading">What People <em>Say</em></h2>
+          <p class="section__subtitle">Words from the clients and colleagues I've had the privilege to work with.</p>
+        </div>
+
+        <div class="testimonials__slider" data-reveal>
+          <div class="testimonials__track" id="testimonialsTrack" role="list">
+
+            <div class="testimonial-card glass-card" role="listitem">
+              <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+              </div>
+              <blockquote class="testimonial-card__quote">Ahmed completely transformed our platform. The performance
+                improvements alone saved us over $30k/year in infrastructure costs. Truly exceptional engineering work.
+              </blockquote>
+              <div class="testimonial-card__author">
+                <div class="testimonial-card__avatar" aria-hidden="true">BI</div>
+                <div><strong>Bilal</strong><span>CTO, Nano Technologies</span></div>
+              </div>
+            </div>
+
+            <div class="testimonial-card glass-card" role="listitem">
+              <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+              </div>
+              <blockquote class="testimonial-card__quote">Working with Ahmed felt like having a 10-person team in one
+                engineer. He shipped our MVP in 6 weeks, fully tested and production-ready. We raised our seed round
+                with that product.</blockquote>
+              <div class="testimonial-card__author">
+                <div class="testimonial-card__avatar" aria-hidden="true">EK</div>
+                <div><strong>Ehtram Khan</strong><span>Founder, MindSpace</span></div>
+              </div>
+            </div>
+
+            <div class="testimonial-card glass-card" role="listitem">
+              <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+              </div>
+              <blockquote class="testimonial-card__quote">The code Ahmed writes is like poetry — clean, documented, and
+                thoughtfully structured. Our new team members can get onboarded in days instead of weeks because of the
+                standards he set.</blockquote>
+              <div class="testimonial-card__author">
+                <div class="testimonial-card__avatar" aria-hidden="true">SA</div>
+                <div><strong>Saad Ahmed</strong><span>Lead Engineer, Vertex Labs</span></div>
+              </div>
+            </div>
+
+            <div class="testimonial-card glass-card" role="listitem">
+              <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+              </div>
+              <blockquote class="testimonial-card__quote">Ahmed doesn't just write code — he solves problems. He
+                challenged our assumptions and the product ended up significantly better because of his contributions.
+              </blockquote>
+              <div class="testimonial-card__author">
+                <div class="testimonial-card__avatar" aria-hidden="true">AA</div>
+                <div><strong>Ali Akbar</strong><span>Product Director</span></div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="testimonials__controls" aria-label="Testimonial navigation">
+            <button class="testimonials__btn" id="testimonialPrev" aria-label="Previous testimonial">
+              <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+            </button>
+            <div class="testimonials__dots" id="testimonialDots" role="tablist" aria-label="Testimonial indicators">
+              <button class="testimonials__dot testimonials__dot--active" role="tab" aria-selected="true" data-index="0"
+                aria-label="Testimonial 1"></button>
+              <button class="testimonials__dot" role="tab" aria-selected="false" data-index="1"
+                aria-label="Testimonial 2"></button>
+              <button class="testimonials__dot" role="tab" aria-selected="false" data-index="2"
+                aria-label="Testimonial 3"></button>
+              <button class="testimonials__dot" role="tab" aria-selected="false" data-index="3"
+                aria-label="Testimonial 4"></button>
+            </div>
+            <button class="testimonials__btn" id="testimonialNext" aria-label="Next testimonial">
+              <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTACT SECTION
+    ============================================================ -->
+    <section class="contact section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section__header" data-reveal>
+          <div class="section__eyebrow">Get In Touch</div>
+          <h2 class="section__title" id="contact-heading">Let's Build Something <em>Together</em></h2>
+          <p class="section__subtitle">Have a project in mind? I'm open to freelance, contracts, and full-time roles.
+          </p>
+        </div>
+
+        <div class="contact__inner">
+
+          <div class="contact__info" data-reveal="left">
+            <div class="contact__info-item">
+              <div class="contact__info-icon" aria-hidden="true"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <h3>Email</h3>
+                <a href="mailto:ehtramkhan47@gmail.com">ehtramkhan47@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact__info-item">
+              <div class="contact__info-icon" aria-hidden="true"><i class="fa-solid fa-location-dot"></i></div>
+              <div>
+                <h3>Location</h3>
+                <p>Bhakkar, Punjab</p>
+              </div>
+            </div>
+            <div class="contact__info-item">
+              <div class="contact__info-icon" aria-hidden="true"><i class="fa-solid fa-calendar-check"></i></div>
+              <div>
+                <h3>Availability</h3>
+                <p>Open to new projects — <span class="contact__available">Available Now</span></p>
+              </div>
+            </div>
+
+            <!-- ✅ UPDATED: Added Facebook and Instagram icons -->
+           
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact__form-wrapper" data-reveal="right">
+            <form class="contact__form glass-card" id="contactForm" novalidate aria-label="Contact form">
+              <div class="form-group">
+                <label for="name">Full Name <span aria-hidden="true">*</span></label>
+                <input type="text" id="name" name="name" placeholder="John Doe" required autocomplete="name"
+                  aria-required="true" aria-describedby="name-error" />
+                <span class="form-error" id="name-error" role="alert" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contactEmail">Email Address <span aria-hidden="true">*</span></label>
+                <input type="email" id="contactEmail" name="email" placeholder="john@example.com" required
+                  autocomplete="email" aria-required="true" aria-describedby="email-error" />
+                <span class="form-error" id="email-error" role="alert" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject <span aria-hidden="true">*</span></label>
+                <input type="text" id="subject" name="subject" placeholder="Project Inquiry" required
+                  aria-required="true" aria-describedby="subject-error" />
+                <span class="form-error" id="subject-error" role="alert" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="budget">Budget Range</label>
+                <select id="budget" name="budget">
+                  <option value="">Select a range (optional)</option>
+                  <option value="under-5k">Under $5,000</option>
+                  <option value="5k-15k">$5,000 – $15,000</option>
+                  <option value="15k-50k">$15,000 – $50,000</option>
+                  <option value="50k-plus">$50,000+</option>
+                </select>
+              </div>
+
+              <div class="form-group form-group--full">
+                <label for="message">Message <span aria-hidden="true">*</span></label>
+                <textarea id="message" name="message" placeholder="Tell me about your project, goals, and timeline..."
+                  required rows="5" aria-required="true" aria-describedby="message-error"></textarea>
+                <span class="form-error" id="message-error" role="alert" aria-live="polite"></span>
+                <span class="form-char-count" id="charCount" aria-live="polite">0 / 1000</span>
+              </div>
+
+              <button type="submit" class="btn btn--primary btn--full" id="submitBtn">
+                <span class="btn-text">Send Message</span>
+                <span class="btn-loading" aria-hidden="true">
+                  <i class="fa-solid fa-circle-notch fa-spin"></i>
+                </span>
+                <i class="fa-solid fa-paper-plane btn-icon" aria-hidden="true"></i>
+              </button>
+
+              <div id="formFeedback" role="alert" aria-live="polite"
+                style="margin-top:12px;font-size:14px;text-align:center;"></div>
+
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <a href="#home" class="navbar__logo footer__logo" aria-label="Back to top">
+            <span class="logo-bracket">&lt;</span>EK<span class="logo-bracket">/&gt;</span>
+          </a>
+          <p>Building the web, one line at a time.<br />Available for exceptional opportunities.</p>
+        </div>
+
+        <nav class="footer__nav" aria-label="Footer navigation">
+          <h3>Navigation</h3>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__connect">
+          <h3>Connect</h3>
+          <!-- ✅ UPDATED: Added Facebook and Instagram icons -->
+          <div class="footer__socials" aria-label="Social media links">
+            <a href="https://x.com/Ehtramkhan_04" target="_blank"  aria-label="Twitter"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+            <a href="https://www.facebook.com/profile.php?id=61583140015739" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+            <a href="https://www.instagram.com/ehtram_khan_087/" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+          </div>
+          <a href="mailto:ehtramkhan47@gmail.com" class="footer__email">ehtramkhan47@gmail.com</a>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© <span id="currentYear"></span> Ehtram Khan. Crafted with <i class="fa-solid fa-heart"
+            aria-hidden="true"></i> and too much coffee.</p>
+        <a href="#home" class="footer__back-top" aria-label="Scroll back to top">
+          <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript -->
+  <script src="script.js" defer></script>
+
+  <!-- EmailJS SDK -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+  <!-- Contact Form -->
+  <script src="login.js"></script>
+
+</body>
+
+</html>
